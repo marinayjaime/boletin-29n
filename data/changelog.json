@@ -1,5 +1,29 @@
 [
   {
+    "date": "2026-11-29",
+    "entity": "RegistroBOE",
+    "entityId": "boe-leyes",
+    "action": "importacion",
+    "detail": "4 normas nuevas (2023-11-17 → 2026-11-28): Real Decreto 1061/2026; Real Decreto 1073/2026; Real Decreto 1074/2026; Ley 14/2026.",
+    "by": "Actualización automática (GitHub Actions)"
+  },
+  {
+    "date": "2026-11-29",
+    "entity": "Enlaces",
+    "entityId": "link-report",
+    "action": "verificacion",
+    "detail": "Comprobación de enlaces: 3 rotos (antes 2).",
+    "by": "Actualización automática (GitHub Actions)"
+  },
+  {
+    "date": "2026-11-29",
+    "entity": "StatisticalIndicator",
+    "entityId": "inmigracion",
+    "action": "importacion",
+    "detail": "Serie actualizada desde Eurostat (27 → 27 observaciones).",
+    "by": "Actualización automática (GitHub Actions)"
+  },
+  {
     "date": "2026-11-28",
     "entity": "RegistroBOE",
     "entityId": "boe-leyes",

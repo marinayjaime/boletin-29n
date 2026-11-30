@@ -4,11 +4,11 @@
     "eurostat": {
       "label": "Eurostat",
       "lastAttempt": {
-        "at": "2026-11-29T15:38:46.448Z",
+        "at": "2026-11-30T19:22:06.799Z",
         "ok": true,
         "detail": "33 de 33 series descargadas"
       },
-      "lastSuccess": "2026-11-29T15:38:46.448Z",
+      "lastSuccess": "2026-11-30T19:22:06.799Z",
       "lastError": {
         "at": "2026-11-02T11:18:13.087Z",
         "message": "ipca-indice: fetch failed"
@@ -17,20 +17,20 @@
     "boe": {
       "label": "Registro del BOE",
       "lastAttempt": {
-        "at": "2026-11-29T15:38:48.228Z",
+        "at": "2026-11-30T19:22:08.060Z",
         "ok": true,
-        "detail": "Registro hasta 2026-11-28"
+        "detail": "Registro hasta 2026-11-29"
       },
-      "lastSuccess": "2026-11-29T15:38:48.228Z"
+      "lastSuccess": "2026-11-30T19:22:08.060Z"
     },
     "boe-texto": {
       "label": "Texto íntegro de las leyes",
       "lastAttempt": {
-        "at": "2026-11-29T15:38:50.504Z",
+        "at": "2026-11-30T19:22:08.885Z",
         "ok": true,
         "detail": "410 de 410 textos disponibles"
       },
-      "lastSuccess": "2026-11-29T15:38:50.504Z"
+      "lastSuccess": "2026-11-30T19:22:08.885Z"
     },
     "congreso": {
       "label": "Votaciones del Congreso",
@@ -43,38 +43,38 @@
     "vigilante-polls": {
       "label": "Búsqueda de encuestas nuevas",
       "lastAttempt": {
-        "at": "2026-11-29T15:44:17.815Z",
+        "at": "2026-11-30T19:27:50.377Z",
         "ok": true,
-        "detail": "192 hallazgos para revisión"
+        "detail": "198 hallazgos para revisión"
       },
-      "lastSuccess": "2026-11-29T15:44:17.815Z"
+      "lastSuccess": "2026-11-30T19:27:50.377Z"
     },
     "vigilante-government": {
       "label": "Cambios en el Gobierno",
       "lastAttempt": {
-        "at": "2026-11-29T15:44:19.143Z",
+        "at": "2026-11-30T19:27:51.630Z",
         "ok": true,
-        "detail": "1 hallazgos para revisión"
+        "detail": "23 hallazgos para revisión"
       },
-      "lastSuccess": "2026-11-29T15:44:19.143Z"
+      "lastSuccess": "2026-11-30T19:27:51.630Z"
     },
     "vigilante-programs": {
       "label": "Programas de 2026",
       "lastAttempt": {
-        "at": "2026-11-29T15:44:24.540Z",
+        "at": "2026-11-30T19:27:59.119Z",
         "ok": true,
         "detail": "2 hallazgos para revisión"
       },
-      "lastSuccess": "2026-11-29T15:44:24.540Z"
+      "lastSuccess": "2026-11-30T19:27:59.119Z"
     },
     "vigilante-links": {
       "label": "Enlaces",
       "lastAttempt": {
-        "at": "2026-11-29T15:44:16.747Z",
+        "at": "2026-11-30T19:27:49.560Z",
         "ok": true,
-        "detail": "2 hallazgos para revisión"
+        "detail": "3 hallazgos para revisión"
       },
-      "lastSuccess": "2026-11-29T15:44:16.747Z"
+      "lastSuccess": "2026-11-30T19:27:49.560Z"
     }
   },
   "editorial": {

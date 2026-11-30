@@ -1,5 +1,5 @@
 {
-  "checkedAt": "2026-11-29T15:44:16.745Z",
+  "checkedAt": "2026-11-30T19:27:49.558Z",
   "results": [
     {
       "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-20742",
@@ -118,8 +118,9 @@
     {
       "url": "https://web.archive.org/web/20260903203200/https://www.psoe.es/media-content/2023/10/ACUERDO_GOBIERNO_COALICIO%CC%81N_2023-DEF.pdf?utm_source=chatgpt.com",
       "where": "fuente acuerdo-psoe-sumar-2023 (copia)",
-      "status": 200,
-      "state": "ok"
+      "status": 0,
+      "state": "error",
+      "error": "fetch failed"
     },
     {
       "url": "https://www.pp.es/wp-content/uploads/2026/11/LA-RECONSTRUCCION-NACIONAL.pdf",
@@ -701,8 +702,8 @@
     {
       "url": "https://www.mivau.gob.es",
       "where": "pendiente Viviendas terminadas y vivienda protegida",
-      "status": 403,
-      "state": "bloqueado"
+      "status": 404,
+      "state": "roto"
     },
     {
       "url": "https://www.bde.es",
@@ -725,9 +726,8 @@
     {
       "url": "https://www.educacionfpydeportes.gob.es/servicios-al-ciudadano/estadisticas.html",
       "where": "pendiente Formación Profesional y becas",
-      "status": 0,
-      "state": "error",
-      "error": "fetch failed"
+      "status": 200,
+      "state": "ok"
     },
     {
       "url": "https://www.interior.gob.es",

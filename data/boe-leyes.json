@@ -1,7 +1,7 @@
 {
  "from": "2023-11-17",
- "to": "2026-11-29",
- "importedAt": "2026-11-30T19:22:08.049Z",
+ "to": "2026-12-01",
+ "importedAt": "2026-12-02T02:44:49.741Z",
  "source": "https://www.boe.es/datosabiertos/api/boe/sumario/",
  "items": [
   {
@@ -35827,6 +35827,38 @@
    "kind": "ley",
    "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-25030",
    "scope": "autonomica"
+  },
+  {
+   "id": "BOE-A-2026-25082",
+   "date": "2026-11-30",
+   "title": "Real Decreto 1044/2026, de 25 de noviembre, por el que se modifica el Real Decreto 579/2017, de 9 de junio, por el que se regulan determinados aspectos relativos a la fabricación, presentación y comercialización de los productos del tabaco y los productos relacionados.",
+   "kind": "real_decreto",
+   "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-25082",
+   "scope": "estatal"
+  },
+  {
+   "id": "BOE-A-2026-25185",
+   "date": "2026-12-01",
+   "title": "Real Decreto 1084/2026, de 30 de noviembre, por el que se declara el cese de don Pedro Sánchez Pérez-Castejón como Presidente del Gobierno.",
+   "kind": "real_decreto",
+   "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-25185",
+   "scope": "estatal"
+  },
+  {
+   "id": "BOE-A-2026-25186",
+   "date": "2026-12-01",
+   "title": "Real Decreto 1085/2026, de 30 de noviembre, por el que se declara el cese de los miembros del Gobierno.",
+   "kind": "real_decreto",
+   "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-25186",
+   "scope": "estatal"
+  },
+  {
+   "id": "BOE-A-2026-25275",
+   "date": "2026-12-01",
+   "title": "Real Decreto 1081/2026, de 26 de noviembre, de traspaso de funciones de la Administración del Estado a la Comunidad Foral de Navarra en materia de investigación y desarrollo científico y técnico e innovación.",
+   "kind": "real_decreto",
+   "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-25275",
+   "scope": "estatal"
   }
  ]
 }

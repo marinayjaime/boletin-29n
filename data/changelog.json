@@ -1,5 +1,77 @@
 [
   {
+    "date": "2026-12-02",
+    "entity": "RegistroBOE",
+    "entityId": "boe-leyes",
+    "action": "importacion",
+    "detail": "4 normas nuevas (2023-11-17 → 2026-12-01): Real Decreto 1044/2026; Real Decreto 1084/2026; Real Decreto 1085/2026; Real Decreto 1081/2026.",
+    "by": "Actualización automática (GitHub Actions)"
+  },
+  {
+    "date": "2026-12-02",
+    "entity": "Enlaces",
+    "entityId": "link-report",
+    "action": "verificacion",
+    "detail": "Comprobación de enlaces: 2 rotos (antes 4).",
+    "by": "Actualización automática (GitHub Actions)"
+  },
+  {
+    "date": "2026-12-02",
+    "entity": "StatisticalIndicator",
+    "entityId": "alquiler-ipca",
+    "action": "importacion",
+    "detail": "Serie actualizada desde Eurostat (1921 → 1921 observaciones).",
+    "by": "Actualización automática (GitHub Actions)"
+  },
+  {
+    "date": "2026-12-02",
+    "entity": "StatisticalIndicator",
+    "entityId": "inflacion-alimentos",
+    "action": "importacion",
+    "detail": "Serie actualizada desde Eurostat (1921 → 1921 observaciones).",
+    "by": "Actualización automática (GitHub Actions)"
+  },
+  {
+    "date": "2026-12-02",
+    "entity": "StatisticalIndicator",
+    "entityId": "inflacion-mensual",
+    "action": "importacion",
+    "detail": "Serie actualizada desde Eurostat (1932 → 1937 observaciones).",
+    "by": "Actualización automática (GitHub Actions)"
+  },
+  {
+    "date": "2026-12-02",
+    "entity": "StatisticalIndicator",
+    "entityId": "inflacion",
+    "action": "importacion",
+    "detail": "Serie actualizada desde Eurostat (1921 → 1926 observaciones).",
+    "by": "Actualización automática (GitHub Actions)"
+  },
+  {
+    "date": "2026-12-02",
+    "entity": "StatisticalIndicator",
+    "entityId": "pib-crecimiento",
+    "action": "importacion",
+    "detail": "Serie actualizada desde Eurostat (72 → 72 observaciones).",
+    "by": "Actualización automática (GitHub Actions)"
+  },
+  {
+    "date": "2026-12-02",
+    "entity": "StatisticalIndicator",
+    "entityId": "pib-per-capita",
+    "action": "importacion",
+    "detail": "Serie actualizada desde Eurostat (186 → 186 observaciones).",
+    "by": "Actualización automática (GitHub Actions)"
+  },
+  {
+    "date": "2026-12-02",
+    "entity": "StatisticalIndicator",
+    "entityId": "productividad",
+    "action": "importacion",
+    "detail": "Serie actualizada desde Eurostat (186 → 186 observaciones).",
+    "by": "Actualización automática (GitHub Actions)"
+  },
+  {
     "date": "2026-11-30",
     "entity": "RegistroBOE",
     "entityId": "boe-leyes",

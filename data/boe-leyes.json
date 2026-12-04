@@ -1,7 +1,7 @@
 {
  "from": "2023-11-17",
- "to": "2026-12-02",
- "importedAt": "2026-12-03T07:33:32.385Z",
+ "to": "2026-12-03",
+ "importedAt": "2026-12-04T14:57:12.673Z",
  "source": "https://www.boe.es/datosabiertos/api/boe/sumario/",
  "items": [
   {
@@ -35858,6 +35858,54 @@
    "title": "Real Decreto 1081/2026, de 26 de noviembre, de traspaso de funciones de la Administración del Estado a la Comunidad Foral de Navarra en materia de investigación y desarrollo científico y técnico e innovación.",
    "kind": "real_decreto",
    "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-25275",
+   "scope": "estatal"
+  },
+  {
+   "id": "BOE-A-2026-25363",
+   "date": "2026-12-03",
+   "title": "Ley 5/2026, de 13 de noviembre, de modificación de la Ley 23/2006, de 20 de diciembre, de capitalidad de Palma.",
+   "kind": "ley",
+   "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-25363",
+   "scope": "autonomica"
+  },
+  {
+   "id": "BOE-A-2026-25364",
+   "date": "2026-12-03",
+   "title": "Ley 6/2026, de 13 de noviembre, del régimen patrimonial del matrimonio.",
+   "kind": "ley",
+   "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-25364",
+   "scope": "autonomica"
+  },
+  {
+   "id": "BOE-A-2026-25371",
+   "date": "2026-12-03",
+   "title": "Real Decreto 1088/2026, de 2 de diciembre, por el que se dispone el cese de don Ricardo Morón Prieto como Director de Coordinación Jurídica de la Vicepresidenta Segunda del Gobierno.",
+   "kind": "real_decreto",
+   "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-25371",
+   "scope": "estatal"
+  },
+  {
+   "id": "BOE-A-2026-25444",
+   "date": "2026-12-03",
+   "title": "Real Decreto 1079/2026, de 26 de noviembre, de traspaso de funciones y servicios de la Administración General del Estado a la Comunidad Autónoma de Galicia en materia de aeropuertos y helipuertos no calificados de interés general por el Estado y deportivos.",
+   "kind": "real_decreto",
+   "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-25444",
+   "scope": "estatal"
+  },
+  {
+   "id": "BOE-A-2026-25445",
+   "date": "2026-12-03",
+   "title": "Real Decreto 1080/2026, de 26 de noviembre, de traspaso de funciones y servicios a la Comunidad Autónoma de Galicia en materia de ejecución de la legislación laboral del Estado sobre autorizaciones iniciales de trabajo por cuenta propia o ajena de las personas extranjeras cuya relación laboral se desarrolle en Galicia.",
+   "kind": "real_decreto",
+   "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-25445",
+   "scope": "estatal"
+  },
+  {
+   "id": "BOE-A-2026-25458",
+   "date": "2026-12-03",
+   "title": "Real Decreto 1089/2026, de 2 de diciembre, por el que se declaran oficiales las cifras de población resultantes de la revisión del Padrón municipal referidas al 1 de enero de 2026.",
+   "kind": "real_decreto",
+   "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-25458",
    "scope": "estatal"
   }
  ]

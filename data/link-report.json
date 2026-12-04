@@ -1,5 +1,5 @@
 {
-  "checkedAt": "2026-12-03T07:39:06.013Z",
+  "checkedAt": "2026-12-04T15:07:03.364Z",
   "results": [
     {
       "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-20742",
@@ -70,8 +70,9 @@
     {
       "url": "https://web.archive.org/web/20240324003313/https://podemos.info/wp-content/uploads/2019/10/Podemos_programa_generales_10N.pdf",
       "where": "fuente podemos-programa-2019 (copia)",
-      "status": 200,
-      "state": "ok"
+      "status": 0,
+      "state": "error",
+      "error": "fetch failed"
     },
     {
       "url": "https://podemos.info/wp-content/uploads/2024/05/Programa-PODEMOS-elecciones-europeas-2024.pdf",
@@ -82,8 +83,9 @@
     {
       "url": "https://web.archive.org/web/20240524025157/https://podemos.info/wp-content/uploads/2024/05/Programa-PODEMOS-elecciones-europeas-2024.pdf",
       "where": "fuente podemos-europeas-2024 (copia)",
-      "status": 200,
-      "state": "ok"
+      "status": 0,
+      "state": "error",
+      "error": "fetch failed"
     },
     {
       "url": "https://www.congreso.es/es/opendata/votaciones",
@@ -118,8 +120,9 @@
     {
       "url": "https://web.archive.org/web/20260903203200/https://www.psoe.es/media-content/2023/10/ACUERDO_GOBIERNO_COALICIO%CC%81N_2023-DEF.pdf?utm_source=chatgpt.com",
       "where": "fuente acuerdo-psoe-sumar-2023 (copia)",
-      "status": 200,
-      "state": "ok"
+      "status": 0,
+      "state": "error",
+      "error": "fetch failed"
     },
     {
       "url": "https://www.pp.es/wp-content/uploads/2026/11/LA-RECONSTRUCCION-NACIONAL.pdf",

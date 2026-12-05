@@ -1,7 +1,7 @@
 {
  "from": "2023-11-17",
- "to": "2026-12-03",
- "importedAt": "2026-12-04T14:57:12.673Z",
+ "to": "2026-12-04",
+ "importedAt": "2026-12-05T15:42:24.429Z",
  "source": "https://www.boe.es/datosabiertos/api/boe/sumario/",
  "items": [
   {
@@ -35906,6 +35906,22 @@
    "title": "Real Decreto 1089/2026, de 2 de diciembre, por el que se declaran oficiales las cifras de población resultantes de la revisión del Padrón municipal referidas al 1 de enero de 2026.",
    "kind": "real_decreto",
    "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-25458",
+   "scope": "estatal"
+  },
+  {
+   "id": "BOE-A-2026-25486",
+   "date": "2026-12-04",
+   "title": "Real Decreto 1086/2026, de 2 de diciembre, por el que se promueve al empleo de Vicealmirante del Cuerpo General de la Armada al Contralmirante don Santiago Vila Barrón.",
+   "kind": "real_decreto",
+   "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-25486",
+   "scope": "estatal"
+  },
+  {
+   "id": "BOE-A-2026-25487",
+   "date": "2026-12-04",
+   "title": "Real Decreto 1087/2026, de 2 de diciembre, por el que se promueve al empleo de Contralmirante del Cuerpo General de la Armada al Capitán de Navío don Juan Bautista Payá Martínez.",
+   "kind": "real_decreto",
+   "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-25487",
    "scope": "estatal"
   }
  ]

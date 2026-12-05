@@ -1,5 +1,21 @@
 [
   {
+    "date": "2026-12-05",
+    "entity": "RegistroBOE",
+    "entityId": "boe-leyes",
+    "action": "importacion",
+    "detail": "2 normas nuevas (2023-11-17 → 2026-12-04): Real Decreto 1086/2026; Real Decreto 1087/2026.",
+    "by": "Actualización automática (GitHub Actions)"
+  },
+  {
+    "date": "2026-12-05",
+    "entity": "Enlaces",
+    "entityId": "link-report",
+    "action": "verificacion",
+    "detail": "Comprobación de enlaces: 4 rotos (antes 7).",
+    "by": "Actualización automática (GitHub Actions)"
+  },
+  {
     "date": "2026-12-04",
     "entity": "RegistroBOE",
     "entityId": "boe-leyes",

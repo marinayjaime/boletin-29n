@@ -1,5 +1,29 @@
 [
   {
+    "date": "2026-12-06",
+    "entity": "RegistroBOE",
+    "entityId": "boe-leyes",
+    "action": "importacion",
+    "detail": "2 normas nuevas (2023-11-17 → 2026-12-05): Ley 6/2026; Ley 7/2026.",
+    "by": "Actualización automática (GitHub Actions)"
+  },
+  {
+    "date": "2026-12-06",
+    "entity": "Enlaces",
+    "entityId": "link-report",
+    "action": "verificacion",
+    "detail": "Comprobación de enlaces: 5 rotos (antes 4).",
+    "by": "Actualización automática (GitHub Actions)"
+  },
+  {
+    "date": "2026-12-06",
+    "entity": "StatisticalIndicator",
+    "entityId": "euribor",
+    "action": "importacion",
+    "detail": "Serie actualizada desde Eurostat (322 → 323 observaciones).",
+    "by": "Actualización automática (GitHub Actions)"
+  },
+  {
     "date": "2026-12-05",
     "entity": "RegistroBOE",
     "entityId": "boe-leyes",

@@ -1,7 +1,7 @@
 {
  "from": "2023-11-17",
- "to": "2026-12-04",
- "importedAt": "2026-12-05T15:42:24.429Z",
+ "to": "2026-12-05",
+ "importedAt": "2026-12-06T15:44:26.472Z",
  "source": "https://www.boe.es/datosabiertos/api/boe/sumario/",
  "items": [
   {
@@ -35923,6 +35923,22 @@
    "kind": "real_decreto",
    "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-25487",
    "scope": "estatal"
+  },
+  {
+   "id": "BOE-A-2026-25579",
+   "date": "2026-12-05",
+   "title": "Ley 6/2026, de 1 de octubre, de Espectáculos Públicos y Actividades Recreativas de Castilla-La Mancha.",
+   "kind": "ley",
+   "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-25579",
+   "scope": "autonomica"
+  },
+  {
+   "id": "BOE-A-2026-25580",
+   "date": "2026-12-05",
+   "title": "Ley 7/2026, de 23 de octubre, de medidas urgentes para la movilización de suelo, el impulso de la vivienda y la simplificación urbanística de Castilla-La Mancha.",
+   "kind": "ley",
+   "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-25580",
+   "scope": "autonomica"
   }
  ]
 }

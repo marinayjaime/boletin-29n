@@ -1,5 +1,37 @@
 [
   {
+    "date": "2026-12-09",
+    "entity": "RegistroBOE",
+    "entityId": "boe-leyes",
+    "action": "importacion",
+    "detail": "0 normas nuevas (2023-11-17 → 2026-12-08).",
+    "by": "Actualización automática (GitHub Actions)"
+  },
+  {
+    "date": "2026-12-09",
+    "entity": "Enlaces",
+    "entityId": "link-report",
+    "action": "verificacion",
+    "detail": "Comprobación de enlaces: 11 rotos (antes 3).",
+    "by": "Actualización automática (GitHub Actions)"
+  },
+  {
+    "date": "2026-12-09",
+    "entity": "StatisticalIndicator",
+    "entityId": "arope",
+    "action": "importacion",
+    "detail": "Serie actualizada desde Eurostat (66 → 66 observaciones).",
+    "by": "Actualización automática (GitHub Actions)"
+  },
+  {
+    "date": "2026-12-09",
+    "entity": "StatisticalIndicator",
+    "entityId": "pobreza-infantil",
+    "action": "importacion",
+    "detail": "Serie actualizada desde Eurostat (66 → 66 observaciones).",
+    "by": "Actualización automática (GitHub Actions)"
+  },
+  {
     "date": "2026-12-08",
     "entity": "RegistroBOE",
     "entityId": "boe-leyes",

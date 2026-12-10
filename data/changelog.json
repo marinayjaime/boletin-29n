@@ -1,5 +1,93 @@
 [
   {
+    "date": "2026-12-10",
+    "entity": "RegistroBOE",
+    "entityId": "boe-leyes",
+    "action": "importacion",
+    "detail": "1 normas nuevas (2023-11-17 → 2026-12-09): Real Decreto 1083/2026.",
+    "by": "Actualización automática (GitHub Actions)"
+  },
+  {
+    "date": "2026-12-10",
+    "entity": "StatisticalIndicator",
+    "entityId": "abandono-escolar",
+    "action": "importacion",
+    "detail": "Serie actualizada desde Eurostat (177 → 177 observaciones).",
+    "by": "Actualización automática (GitHub Actions)"
+  },
+  {
+    "date": "2026-12-10",
+    "entity": "StatisticalIndicator",
+    "entityId": "dependencia-vejez",
+    "action": "importacion",
+    "detail": "Serie actualizada desde Eurostat (179 → 179 observaciones).",
+    "by": "Actualización automática (GitHub Actions)"
+  },
+  {
+    "date": "2026-12-10",
+    "entity": "StatisticalIndicator",
+    "entityId": "empleo",
+    "action": "importacion",
+    "detail": "Serie actualizada desde Eurostat (108 → 108 observaciones).",
+    "by": "Actualización automática (GitHub Actions)"
+  },
+  {
+    "date": "2026-12-10",
+    "entity": "StatisticalIndicator",
+    "entityId": "fecundidad",
+    "action": "importacion",
+    "detail": "Serie actualizada desde Eurostat (163 → 163 observaciones).",
+    "by": "Actualización automática (GitHub Actions)"
+  },
+  {
+    "date": "2026-12-10",
+    "entity": "StatisticalIndicator",
+    "entityId": "paro-juvenil",
+    "action": "importacion",
+    "detail": "Serie actualizada desde Eurostat (108 → 108 observaciones).",
+    "by": "Actualización automática (GitHub Actions)"
+  },
+  {
+    "date": "2026-12-10",
+    "entity": "StatisticalIndicator",
+    "entityId": "paro",
+    "action": "importacion",
+    "detail": "Serie actualizada desde Eurostat (108 → 108 observaciones).",
+    "by": "Actualización automática (GitHub Actions)"
+  },
+  {
+    "date": "2026-12-10",
+    "entity": "StatisticalIndicator",
+    "entityId": "pib-crecimiento",
+    "action": "importacion",
+    "detail": "Serie actualizada desde Eurostat (72 → 72 observaciones).",
+    "by": "Actualización automática (GitHub Actions)"
+  },
+  {
+    "date": "2026-12-10",
+    "entity": "StatisticalIndicator",
+    "entityId": "pib-per-capita",
+    "action": "importacion",
+    "detail": "Serie actualizada desde Eurostat (186 → 186 observaciones).",
+    "by": "Actualización automática (GitHub Actions)"
+  },
+  {
+    "date": "2026-12-10",
+    "entity": "StatisticalIndicator",
+    "entityId": "productividad",
+    "action": "importacion",
+    "detail": "Serie actualizada desde Eurostat (186 → 186 observaciones).",
+    "by": "Actualización automática (GitHub Actions)"
+  },
+  {
+    "date": "2026-12-10",
+    "entity": "StatisticalIndicator",
+    "entityId": "temporalidad",
+    "action": "importacion",
+    "detail": "Serie actualizada desde Eurostat (106 → 106 observaciones).",
+    "by": "Actualización automática (GitHub Actions)"
+  },
+  {
     "date": "2026-12-09",
     "entity": "RegistroBOE",
     "entityId": "boe-leyes",

@@ -1,5 +1,21 @@
 [
   {
+    "date": "2026-12-11",
+    "entity": "RegistroBOE",
+    "entityId": "boe-leyes",
+    "action": "importacion",
+    "detail": "1 normas nuevas (2023-11-17 → 2026-12-10): Real Decreto 1082/2026.",
+    "by": "Actualización automática (GitHub Actions)"
+  },
+  {
+    "date": "2026-12-11",
+    "entity": "StatisticalIndicator",
+    "entityId": "euribor",
+    "action": "importacion",
+    "detail": "Serie actualizada desde Eurostat (323 → 323 observaciones).",
+    "by": "Actualización automática (GitHub Actions)"
+  },
+  {
     "date": "2026-12-10",
     "entity": "RegistroBOE",
     "entityId": "boe-leyes",

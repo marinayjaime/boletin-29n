@@ -1,5 +1,13 @@
 [
   {
+    "date": "2026-12-13",
+    "entity": "RegistroBOE",
+    "entityId": "boe-leyes",
+    "action": "importacion",
+    "detail": "3 normas nuevas (2023-11-17 → 2026-12-12): Real Decreto 1092/2026; Real Decreto 1094/2026; Ley 8/2026.",
+    "by": "Actualización automática (GitHub Actions)"
+  },
+  {
     "date": "2026-12-12",
     "entity": "RegistroBOE",
     "entityId": "boe-leyes",

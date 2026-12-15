@@ -1,5 +1,5 @@
 {
-  "checkedAt": "2026-12-09T21:15:21.209Z",
+  "checkedAt": "2026-12-15T01:59:01.224Z",
   "results": [
     {
       "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-20742",
@@ -88,8 +88,8 @@
     {
       "url": "https://www.congreso.es/es/opendata/votaciones",
       "where": "fuente congreso-votaciones (oficial)",
-      "status": 200,
-      "state": "ok"
+      "status": 403,
+      "state": "bloqueado"
     },
     {
       "url": "https://ec.europa.eu/eurostat/web/user-guides/data-browser/api-data-access/api-detailed-guidelines/api-statistics",
@@ -106,8 +106,8 @@
     {
       "url": "https://www.congreso.es/public_oficiales/L15/CONG/DS/PL/DSCD-15-PL-7.PDF",
       "where": "fuente congreso-ds-15-pl-7 (oficial)",
-      "status": 200,
-      "state": "ok"
+      "status": 403,
+      "state": "bloqueado"
     },
     {
       "url": "https://www.psoe.es/media-content/2023/10/ACUERDO_GOBIERNO_COALICIO%CC%81N_2023-DEF.pdf",
@@ -292,14 +292,14 @@
     {
       "url": "https://www.congreso.es/es/opendata/votaciones?p_p_id=votaciones&p_p_lifecycle=0&p_p_state=normal&p_p_mode=view&targetLegislatura=XV&targetDate=10/01/2024",
       "where": "promesa acuerdo-2023-abonos-2024",
-      "status": 200,
-      "state": "ok"
+      "status": 403,
+      "state": "bloqueado"
     },
     {
       "url": "https://www.congreso.es/es/opendata/votaciones?p_p_id=votaciones&p_p_lifecycle=0&p_p_state=normal&p_p_mode=view&targetLegislatura=XV&targetDate=22/01/2025",
       "where": "promesa acuerdo-2023-gravamenes",
-      "status": 200,
-      "state": "ok"
+      "status": 403,
+      "state": "bloqueado"
     },
     {
       "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2025-1560",
@@ -310,8 +310,8 @@
     {
       "url": "https://www.congreso.es/es/opendata/votaciones?p_p_id=votaciones&p_p_lifecycle=0&p_p_state=normal&p_p_mode=view&targetLegislatura=XV&targetDate=12/02/2025",
       "where": "promesa psoe-2023-revalorizacion-pensiones",
-      "status": 200,
-      "state": "ok"
+      "status": 403,
+      "state": "bloqueado"
     },
     {
       "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-2548",
@@ -322,44 +322,44 @@
     {
       "url": "https://www.congreso.es/es/opendata/votaciones?p_p_id=votaciones&p_p_lifecycle=0&p_p_state=normal&p_p_mode=view&targetLegislatura=XV&targetDate=26/02/2026",
       "where": "promesa psoe-2023-revalorizacion-pensiones",
-      "status": 200,
-      "state": "ok"
+      "status": 403,
+      "state": "bloqueado"
     },
     {
       "url": "https://www.congreso.es/es/opendata/votaciones?p_p_id=votaciones&p_p_lifecycle=0&p_p_state=normal&p_p_mode=view&targetLegislatura=XV&targetDate=22/02/2024",
       "where": "promesa psoe-2023-ley-paridad",
-      "status": 200,
-      "state": "ok"
+      "status": 403,
+      "state": "bloqueado"
     },
     {
       "url": "https://www.congreso.es/es/opendata/votaciones?p_p_id=votaciones&p_p_lifecycle=0&p_p_state=normal&p_p_mode=view&targetLegislatura=XV&targetDate=10/09/2025",
       "where": "promesa sumar-2023-jornada-37-5",
-      "status": 200,
-      "state": "ok"
+      "status": 403,
+      "state": "bloqueado"
     },
     {
       "url": "https://www.congreso.es/es/opendata/votaciones?p_p_id=votaciones&p_p_lifecycle=0&p_p_state=normal&p_p_mode=view&targetLegislatura=XV&targetDate=14/10/2025",
       "where": "promesa sumar-2023-jornada-37-5",
-      "status": 200,
-      "state": "ok"
+      "status": 403,
+      "state": "bloqueado"
     },
     {
       "url": "https://www.congreso.es/es/opendata/votaciones?p_p_id=votaciones&p_p_lifecycle=0&p_p_state=normal&p_p_mode=view&targetLegislatura=XV&targetDate=27/11/2025",
       "where": "promesa sumar-2023-reforma-ley-vivienda",
-      "status": 200,
-      "state": "ok"
+      "status": 403,
+      "state": "bloqueado"
     },
     {
       "url": "https://www.congreso.es/es/opendata/votaciones?p_p_id=votaciones&p_p_lifecycle=0&p_p_state=normal&p_p_mode=view&targetLegislatura=XV&targetDate=15/09/2026",
       "where": "promesa sumar-2023-reforma-ley-vivienda",
-      "status": 200,
-      "state": "ok"
+      "status": 403,
+      "state": "bloqueado"
     },
     {
       "url": "https://www.congreso.es/es/opendata/votaciones?p_p_id=votaciones&p_p_lifecycle=0&p_p_state=normal&p_p_mode=view&targetLegislatura=XV&targetDate=21/04/2026",
       "where": "promesa pp-2023-ley-urbanismo",
-      "status": 200,
-      "state": "ok"
+      "status": 403,
+      "state": "bloqueado"
     },
     {
       "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2021-21652",
@@ -370,8 +370,8 @@
     {
       "url": "https://www.congreso.es/es/opendata/votaciones?p_p_id=votaciones&p_p_lifecycle=0&p_p_state=normal&p_p_mode=view&targetLegislatura=XV&targetDate=13/03/2025",
       "where": "promesa psoe-2023-ley-funcion-publica",
-      "status": 200,
-      "state": "ok"
+      "status": 403,
+      "state": "bloqueado"
     },
     {
       "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-7967",
@@ -388,14 +388,14 @@
     {
       "url": "https://www.congreso.es/es/opendata/votaciones?p_p_id=votaciones&p_p_lifecycle=0&p_p_state=normal&p_p_mode=view&targetLegislatura=XV&targetDate=26/03/2026",
       "where": "promesa psoe-2023-ley-zonas-renovables",
-      "status": 200,
-      "state": "ok"
+      "status": 403,
+      "state": "bloqueado"
     },
     {
       "url": "https://www.congreso.es/es/opendata/votaciones?p_p_id=votaciones&p_p_lifecycle=0&p_p_state=normal&p_p_mode=view&targetLegislatura=XV&targetDate=23/07/2024",
       "where": "promesa psoe-2023-ley-paridad",
-      "status": 200,
-      "state": "ok"
+      "status": 403,
+      "state": "bloqueado"
     },
     {
       "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2024-15936",
@@ -406,8 +406,8 @@
     {
       "url": "https://www.congreso.es/es/opendata/votaciones?p_p_id=votaciones&p_p_lifecycle=0&p_p_state=normal&p_p_mode=view&targetLegislatura=XV&targetDate=28/05/2024",
       "where": "promesa psoe-2023-ley-donantes-vivos",
-      "status": 200,
-      "state": "ok"
+      "status": 403,
+      "state": "bloqueado"
     },
     {
       "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2024-26693",
@@ -424,20 +424,20 @@
     {
       "url": "https://www.congreso.es/es/opendata/votaciones?p_p_id=votaciones&p_p_lifecycle=0&p_p_state=normal&p_p_mode=view&targetLegislatura=XV&targetDate=28/05/2026",
       "where": "promesa psoe-2023-ley-politica-farmaceutica",
-      "status": 200,
-      "state": "ok"
+      "status": 403,
+      "state": "bloqueado"
     },
     {
       "url": "https://www.congreso.es/es/opendata/votaciones?p_p_id=votaciones&p_p_lifecycle=0&p_p_state=normal&p_p_mode=view&targetLegislatura=XV&targetDate=21/11/2024",
       "where": "promesa psoe-2023-ley-cliente-financiero",
-      "status": 200,
-      "state": "ok"
+      "status": 403,
+      "state": "bloqueado"
     },
     {
       "url": "https://www.congreso.es/es/opendata/votaciones?p_p_id=votaciones&p_p_lifecycle=0&p_p_state=normal&p_p_mode=view&targetLegislatura=XV&targetDate=13/11/2025",
       "where": "promesa psoe-2023-ley-atencion-clientela",
-      "status": 200,
-      "state": "ok"
+      "status": 403,
+      "state": "bloqueado"
     },
     {
       "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2025-26698",
@@ -454,14 +454,14 @@
     {
       "url": "https://www.congreso.es/es/opendata/votaciones?p_p_id=votaciones&p_p_lifecycle=0&p_p_state=normal&p_p_mode=view&targetLegislatura=XV&targetDate=16/09/2026",
       "where": "promesa psoe-2023-ley-lobbies",
-      "status": 200,
-      "state": "ok"
+      "status": 403,
+      "state": "bloqueado"
     },
     {
       "url": "https://www.congreso.es/es/opendata/votaciones?p_p_id=votaciones&p_p_lifecycle=0&p_p_state=normal&p_p_mode=view&targetLegislatura=XV&targetDate=11/07/2024",
       "where": "promesa psoe-2023-ley-derecho-defensa",
-      "status": 200,
-      "state": "ok"
+      "status": 403,
+      "state": "bloqueado"
     },
     {
       "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2024-23630",
@@ -508,20 +508,20 @@
     {
       "url": "https://www.congreso.es/es/opendata/votaciones?p_p_id=votaciones&p_p_lifecycle=0&p_p_state=normal&p_p_mode=view&targetLegislatura=XV&targetDate=09/09/2025",
       "where": "promesa sanchez-2023-permiso-20",
-      "status": 200,
-      "state": "ok"
+      "status": 403,
+      "state": "bloqueado"
     },
     {
       "url": "https://www.congreso.es/es/opendata/votaciones?p_p_id=votaciones&p_p_lifecycle=0&p_p_state=normal&p_p_mode=view&targetLegislatura=XV&targetDate=12/12/2023",
       "where": "promesa sanchez-2023-amnistia",
-      "status": 200,
-      "state": "ok"
+      "status": 403,
+      "state": "bloqueado"
     },
     {
       "url": "https://www.congreso.es/es/opendata/votaciones?p_p_id=votaciones&p_p_lifecycle=0&p_p_state=normal&p_p_mode=view&targetLegislatura=XV&targetDate=30/05/2024",
       "where": "promesa sanchez-2023-amnistia",
-      "status": 200,
-      "state": "ok"
+      "status": 403,
+      "state": "bloqueado"
     },
     {
       "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2024-11776",
@@ -574,8 +574,8 @@
     {
       "url": "https://www.congreso.es/es/opendata/votaciones?p_p_id=votaciones&p_p_lifecycle=0&p_p_state=normal&p_p_mode=view&targetLegislatura=XV&targetDate=20/06/2024",
       "where": "promesa acuerdo-2023-subsidio-desempleo",
-      "status": 200,
-      "state": "ok"
+      "status": 403,
+      "state": "bloqueado"
     },
     {
       "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2024-26917",
@@ -586,8 +586,8 @@
     {
       "url": "https://www.congreso.es/es/opendata/votaciones?p_p_id=votaciones&p_p_lifecycle=0&p_p_state=normal&p_p_mode=view&targetLegislatura=XV&targetDate=18/01/2024",
       "where": "promesa acuerdo-2023-articulo-49",
-      "status": 200,
-      "state": "ok"
+      "status": 403,
+      "state": "bloqueado"
     },
     {
       "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2024-3099",
@@ -628,14 +628,14 @@
     {
       "url": "https://www.congreso.es/es/opendata/votaciones?p_p_id=votaciones&p_p_lifecycle=0&p_p_state=normal&p_p_mode=view&targetLegislatura=XV&targetDate=29/10/2024",
       "where": "promesa acuerdo-2023-ley-mordaza",
-      "status": 200,
-      "state": "ok"
+      "status": 403,
+      "state": "bloqueado"
     },
     {
       "url": "https://www.congreso.es/es/opendata/votaciones?p_p_id=votaciones&p_p_lifecycle=0&p_p_state=normal&p_p_mode=view&targetLegislatura=XV&targetDate=12/12/2024",
       "where": "promesa acuerdo-2023-ley-mordaza",
-      "status": 200,
-      "state": "ok"
+      "status": 403,
+      "state": "bloqueado"
     },
     {
       "url": "https://www.lamoncloa.gob.es/gobierno/gobiernos/Paginas/index.aspx",
@@ -694,9 +694,8 @@
     {
       "url": "https://www.ine.es",
       "where": "pendiente Población extranjera residente",
-      "status": 0,
-      "state": "error",
-      "error": "fetch failed"
+      "status": 200,
+      "state": "ok"
     },
     {
       "url": "https://www.mivau.gob.es",

@@ -1,6 +1,14 @@
 [
   {
     "date": "2026-12-16",
+    "entity": "Enlaces",
+    "entityId": "link-report",
+    "action": "verificacion",
+    "detail": "Comprobación de enlaces: 10 rotos (antes 10).",
+    "by": "Actualización automática (GitHub Actions)"
+  },
+  {
+    "date": "2026-12-16",
     "entity": "RegistroBOE",
     "entityId": "boe-leyes",
     "action": "importacion",

@@ -1,5 +1,53 @@
 [
   {
+    "date": "2026-12-18",
+    "entity": "RegistroBOE",
+    "entityId": "boe-leyes",
+    "action": "importacion",
+    "detail": "1 normas nuevas (2023-11-17 → 2026-12-17): Real Decreto 1090/2026.",
+    "by": "Actualización automática (GitHub Actions)"
+  },
+  {
+    "date": "2026-12-18",
+    "entity": "Importacion",
+    "entityId": "vigilante-government",
+    "action": "verificacion",
+    "detail": "Fallo en «Cambios en el Gobierno»: fetch failed. Se mantienen los últimos datos correctos.",
+    "by": "Actualización automática (GitHub Actions)"
+  },
+  {
+    "date": "2026-12-18",
+    "entity": "StatisticalIndicator",
+    "entityId": "paro-mensual",
+    "action": "importacion",
+    "detail": "Serie actualizada desde Eurostat (1932 → 1932 observaciones).",
+    "by": "Actualización automática (GitHub Actions)"
+  },
+  {
+    "date": "2026-12-18",
+    "entity": "StatisticalIndicator",
+    "entityId": "pib-crecimiento",
+    "action": "importacion",
+    "detail": "Serie actualizada desde Eurostat (72 → 72 observaciones).",
+    "by": "Actualización automática (GitHub Actions)"
+  },
+  {
+    "date": "2026-12-18",
+    "entity": "StatisticalIndicator",
+    "entityId": "pib-per-capita",
+    "action": "importacion",
+    "detail": "Serie actualizada desde Eurostat (186 → 186 observaciones).",
+    "by": "Actualización automática (GitHub Actions)"
+  },
+  {
+    "date": "2026-12-18",
+    "entity": "StatisticalIndicator",
+    "entityId": "productividad",
+    "action": "importacion",
+    "detail": "Serie actualizada desde Eurostat (186 → 186 observaciones).",
+    "by": "Actualización automática (GitHub Actions)"
+  },
+  {
     "date": "2026-12-17",
     "entity": "RegistroBOE",
     "entityId": "boe-leyes",

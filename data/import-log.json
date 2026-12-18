@@ -1,5 +1,49 @@
 [
   {
+    "date": "2026-12-18T12:56:46.895Z",
+    "importer": "vigilante-programs",
+    "ok": 1,
+    "failures": []
+  },
+  {
+    "date": "2026-12-18T12:56:42.185Z",
+    "importer": "vigilante-government",
+    "ok": 0,
+    "failures": [
+      "fetch failed"
+    ]
+  },
+  {
+    "date": "2026-12-18T12:56:01.101Z",
+    "importer": "vigilante-polls",
+    "ok": 1,
+    "failures": []
+  },
+  {
+    "date": "2026-12-18T12:56:00.336Z",
+    "importer": "vigilante-links",
+    "ok": 1,
+    "failures": []
+  },
+  {
+    "date": "2026-12-18T12:53:58.544Z",
+    "importer": "boe-texto",
+    "ok": 1,
+    "failures": []
+  },
+  {
+    "date": "2026-12-18T12:53:57.830Z",
+    "importer": "boe",
+    "ok": 1,
+    "failures": []
+  },
+  {
+    "date": "2026-12-18T12:53:56.552Z",
+    "importer": "eurostat",
+    "ok": 1,
+    "failures": []
+  },
+  {
     "date": "2026-12-17T13:17:12.195Z",
     "importer": "vigilante-programs",
     "ok": 1,
@@ -433,48 +477,6 @@
   },
   {
     "date": "2026-12-07T19:49:48.625Z",
-    "importer": "vigilante-polls",
-    "ok": 1,
-    "failures": []
-  },
-  {
-    "date": "2026-12-07T19:49:47.745Z",
-    "importer": "vigilante-links",
-    "ok": 1,
-    "failures": []
-  },
-  {
-    "date": "2026-12-07T19:44:26.915Z",
-    "importer": "boe-texto",
-    "ok": 1,
-    "failures": []
-  },
-  {
-    "date": "2026-12-07T19:44:26.321Z",
-    "importer": "boe",
-    "ok": 1,
-    "failures": []
-  },
-  {
-    "date": "2026-12-07T19:44:25.341Z",
-    "importer": "eurostat",
-    "ok": 1,
-    "failures": []
-  },
-  {
-    "date": "2026-12-06T15:52:37.816Z",
-    "importer": "vigilante-programs",
-    "ok": 1,
-    "failures": []
-  },
-  {
-    "date": "2026-12-06T15:52:32.712Z",
-    "importer": "vigilante-government",
-    "ok": 1,
-    "failures": []
-  },
-  {
-    "date": "2026-12-06T15:52:31.280Z",
     "importer": "vigilante-polls",
     "ok": 1,
     "failures": []

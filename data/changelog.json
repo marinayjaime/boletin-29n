@@ -1,5 +1,21 @@
 [
   {
+    "date": "2026-12-19",
+    "entity": "RegistroBOE",
+    "entityId": "boe-leyes",
+    "action": "importacion",
+    "detail": "6 normas nuevas (2023-11-17 → 2026-12-18): Real Decreto 1099/2026; Real Decreto 1100/2026; Real Decreto 1101/2026; Real Decreto 1102/2026; Real Decreto 1103/2026.",
+    "by": "Actualización automática (GitHub Actions)"
+  },
+  {
+    "date": "2026-12-19",
+    "entity": "StatisticalIndicator",
+    "entityId": "paro-mensual",
+    "action": "importacion",
+    "detail": "Serie actualizada desde Eurostat (1932 → 1932 observaciones).",
+    "by": "Actualización automática (GitHub Actions)"
+  },
+  {
     "date": "2026-12-18",
     "entity": "RegistroBOE",
     "entityId": "boe-leyes",
